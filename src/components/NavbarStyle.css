@@ -1,0 +1,35 @@
+.navbar-header{
+    background-color: rgb(161, 225, 148);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 10px;
+    font-weight: 700;
+}
+
+.right-menu ul{
+    display: inline-flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 20px;
+
+}
+
+.right-menu ul li{
+    display: inline-flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.right-menu ul li a {
+  text-decoration: none;   /* removes underline */
+  /* color: #333; */
+  /* font-size: 20px; */
+  /* font-weight: 500; */
+}
+
+.right-menu ul li a:hover {
+  color: #0d6efd;
+}
